@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+/* Warm saffron + deep teal on soft sand. Utilities: bg-saffron-500, text-teal-800, bg-sand-50 ... */
+@theme {
+  --color-saffron-50: #fff7eb;
+  --color-saffron-100: #ffebcc;
+  --color-saffron-200: #ffd699;
+  --color-saffron-300: #ffbb5c;
+  --color-saffron-400: #faa02e;
+  --color-saffron-500: #f2840f;
+  --color-saffron-600: #d96a08;
+  --color-saffron-700: #b35109;
+  --color-saffron-800: #8f400e;
+  --color-saffron-900: #74360f;
+
+  --color-teal-50: #edfaf9;
+  --color-teal-100: #d3f2f0;
+  --color-teal-200: #a9e5e2;
+  --color-teal-300: #72d1ce;
+  --color-teal-400: #3db5b3;
+  --color-teal-500: #1f9a9a;
+  --color-teal-600: #167b7e;
+  --color-teal-700: #146165;
+  --color-teal-800: #144f53;
+  --color-teal-900: #134246;
+  --color-teal-950: #08292d;
+
+  --color-sand-50: #fdfbf7;
+  --color-sand-100: #faf5ec;
+  --color-sand-200: #f2e9d8;
+  --color-sand-300: #e6d8bd;
+
+  --font-display: Georgia, "Times New Roman", serif;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body {
+    background-color: var(--color-sand-50);
+    color: var(--color-teal-950);
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  h1, h2, h3 { font-family: var(--font-display); letter-spacing: -0.01em; }
+  :focus-visible { outline: 3px solid var(--color-saffron-500); outline-offset: 2px; border-radius: 4px; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+  }
+}
